@@ -19,12 +19,6 @@ An independent Python-based validation was also performed separately to verify t
 - `RSM Datathon Use Case Summary.pdf`  
   Original datathon problem statement and business requirements.
 
-- `RSM Tax Employee dataset.xlsx`  
-  Employee office and bill-rate dataset used for cost and productivity impact calculations.
-
-- `us_flight_data_latest_clean.xlsx`  
-  Cleaned flight dataset containing routes, durations, and airfare information used in optimization analysis.
-
 ## Tools & Technologies
 - Alteryx
 - Python
@@ -36,4 +30,4 @@ An independent Python-based validation was also performed separately to verify t
 - AI-Assisted Data Processing
 
 ## Note
-This project was completed as part of a datathon focused on solving a real-world operational optimization problem using analytics workflows and AI-assisted data preparation techniques.
+This project was completed as part of a datathon focused on solving a real-world operational optimization problem using analytics workflows and AI-assisted data preparation techniques. The large intermediate and cleaned datasets are not included. The repository focuses on the workflow logic, optimization methodology, and analytical approach used during the datathon.
